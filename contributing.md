@@ -197,4 +197,4 @@ Use the button in the Quick Start section.
 
 ---
 
-*Bodycam · Updated 2026-12-08 · Shared under the MIT License*
+*Bodycam · Updated 2026-12-09 · Shared under the MIT License*
